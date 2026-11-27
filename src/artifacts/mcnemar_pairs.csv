@@ -1,0 +1,7 @@
+model_A,model_B,A_ok_B_wrong,A_wrong_B_ok
+XGBoost,CatBoost,486,593
+XGBoost,LightGBM,361,389
+XGBoost,HistGradientBoosting,351,377
+CatBoost,LightGBM,557,478
+CatBoost,HistGradientBoosting,605,524
+LightGBM,HistGradientBoosting,389,387

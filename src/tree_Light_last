@@ -1,0 +1,287 @@
+digraph {
+    graph [ rankdir=TB ]
+
+    0 [ label="RESP Breath-0_min<-0.000119007869" ]
+    0 -> 1 [label="yes" color="#FF0000"]
+    0 -> 2 [label="no, missing" color="#0000FF"]
+
+    1 [ label="RESP Breath-0_min<-0.000127938183" ]
+    1 -> 3 [label="yes" color="#FF0000"]
+    1 -> 4 [label="no, missing" color="#0000FF"]
+
+    3 [ label="RESP Breath-0_resp_rate<26.3543186" ]
+    3 -> 7 [label="yes" color="#FF0000"]
+    3 -> 8 [label="no, missing" color="#0000FF"]
+
+    7 [ label="RESP Breath-0_std<0.000120912038" ]
+    7 -> 15 [label="yes" color="#FF0000"]
+    7 -> 16 [label="no, missing" color="#0000FF"]
+
+    15 [ label="RESP Breath-0_entropy<5.90260506" ]
+    15 -> 31 [label="yes" color="#FF0000"]
+    15 -> 32 [label="no, missing" color="#0000FF"]
+
+    31 [ label="RESP Breath-0_min<-0.000147079627" ]
+    31 -> 55 [label="yes" color="#FF0000"]
+    31 -> 56 [label="no, missing" color="#0000FF"]
+
+    55 [ label="leaf=0.0054007466" ]
+
+    56 [ label="leaf=-0.00546391821" ]
+
+    32 [ label="RESP Breath-0_mean<-9.20548359e-07" ]
+    32 -> 57 [label="yes" color="#FF0000"]
+    32 -> 58 [label="no, missing" color="#0000FF"]
+
+    57 [ label="leaf=-0.0232085921" ]
+
+    58 [ label="leaf=0.000325303379" ]
+
+    16 [ label="RESP Breath-0_min<-0.000332149473" ]
+    16 -> 33 [label="yes" color="#FF0000"]
+    16 -> 34 [label="no, missing" color="#0000FF"]
+
+    33 [ label="RESP Breath-0_std<0.000290298776" ]
+    33 -> 59 [label="yes" color="#FF0000"]
+    33 -> 60 [label="no, missing" color="#0000FF"]
+
+    59 [ label="leaf=0.00323825004" ]
+
+    60 [ label="leaf=-0.00103759766" ]
+
+    34 [ label="RESP Breath-0_p90<0.000358622783" ]
+    34 -> 61 [label="yes" color="#FF0000"]
+    34 -> 62 [label="no, missing" color="#0000FF"]
+
+    61 [ label="leaf=-0.0116340881" ]
+
+    62 [ label="leaf=0.0246237759" ]
+
+    8 [ label="RESP Breath-1_entropy<3.43994093" ]
+    8 -> 17 [label="yes" color="#FF0000"]
+    8 -> 18 [label="no, missing" color="#0000FF"]
+
+    17 [ label="RESP Breath-0_max<0.000106236024" ]
+    17 -> 35 [label="yes" color="#FF0000"]
+    17 -> 36 [label="no, missing" color="#0000FF"]
+
+    35 [ label="RESP Breath-0_max<0.000103665232" ]
+    35 -> 63 [label="yes" color="#FF0000"]
+    35 -> 64 [label="no, missing" color="#0000FF"]
+
+    63 [ label="leaf=-0.013775954" ]
+
+    64 [ label="leaf=0.019305585" ]
+
+    36 [ label="RESP Breath-1_entropy<1.93137443" ]
+    36 -> 65 [label="yes" color="#FF0000"]
+    36 -> 66 [label="no, missing" color="#0000FF"]
+
+    65 [ label="leaf=-0" ]
+
+    66 [ label="leaf=-0.0292604063" ]
+
+    18 [ label="leaf=0.0208844971" ]
+
+    4 [ label="RESP Breath-1_std<0.0124032097" ]
+    4 -> 9 [label="yes" color="#FF0000"]
+    4 -> 10 [label="no, missing" color="#0000FF"]
+
+    9 [ label="RESP Breath-1_entropy<3.45701838" ]
+    9 -> 19 [label="yes" color="#FF0000"]
+    9 -> 20 [label="no, missing" color="#0000FF"]
+
+    19 [ label="RESP Breath-1_std<0.000167369624" ]
+    19 -> 37 [label="yes" color="#FF0000"]
+    19 -> 38 [label="no, missing" color="#0000FF"]
+
+    37 [ label="RESP Breath-0_p90<4.88049518e-05" ]
+    37 -> 67 [label="yes" color="#FF0000"]
+    37 -> 68 [label="no, missing" color="#0000FF"]
+
+    67 [ label="leaf=-0.000368028559" ]
+
+    68 [ label="leaf=0.056801375" ]
+
+    38 [ label="RESP Breath-1_slope<-8.95483481e-07" ]
+    38 -> 69 [label="yes" color="#FF0000"]
+    38 -> 70 [label="no, missing" color="#0000FF"]
+
+    69 [ label="leaf=0.0171013791" ]
+
+    70 [ label="leaf=-0.00584961753" ]
+
+    20 [ label="RESP Breath-1_min<-0.000264402915" ]
+    20 -> 39 [label="yes" color="#FF0000"]
+    20 -> 40 [label="no, missing" color="#0000FF"]
+
+    39 [ label="leaf=-0.027046416" ]
+
+    40 [ label="RESP Breath-0_max<0.000127212435" ]
+    40 -> 71 [label="yes" color="#FF0000"]
+    40 -> 72 [label="no, missing" color="#0000FF"]
+
+    71 [ label="leaf=-0.0150865689" ]
+
+    72 [ label="leaf=0.0237041917" ]
+
+    10 [ label="RESP Breath-0_slope<1.00193684e-08" ]
+    10 -> 21 [label="yes" color="#FF0000"]
+    10 -> 22 [label="no, missing" color="#0000FF"]
+
+    21 [ label="RESP Breath-1_std<0.0622612089" ]
+    21 -> 41 [label="yes" color="#FF0000"]
+    21 -> 42 [label="no, missing" color="#0000FF"]
+
+    41 [ label="RESP Breath-0_resp_rate<19.7080288" ]
+    41 -> 73 [label="yes" color="#FF0000"]
+    41 -> 74 [label="no, missing" color="#0000FF"]
+
+    73 [ label="leaf=0.00698679406" ]
+
+    74 [ label="leaf=-0.0205489099" ]
+
+    42 [ label="leaf=0.0251264032" ]
+
+    22 [ label="RESP Breath-0_std<3.87959954e-05" ]
+    22 -> 43 [label="yes" color="#FF0000"]
+    22 -> 44 [label="no, missing" color="#0000FF"]
+
+    43 [ label="RESP Breath-1_max<0.0342793949" ]
+    43 -> 75 [label="yes" color="#FF0000"]
+    43 -> 76 [label="no, missing" color="#0000FF"]
+
+    75 [ label="leaf=-0.00671250001" ]
+
+    76 [ label="leaf=0.0203676" ]
+
+    44 [ label="RESP Breath-1_std<0.0167718921" ]
+    44 -> 77 [label="yes" color="#FF0000"]
+    44 -> 78 [label="no, missing" color="#0000FF"]
+
+    77 [ label="leaf=0.0241680853" ]
+
+    78 [ label="leaf=-0.0252525359" ]
+
+    2 [ label="RESP Breath-0_resp_rate<20.2702694" ]
+    2 -> 5 [label="yes" color="#FF0000"]
+    2 -> 6 [label="no, missing" color="#0000FF"]
+
+    5 [ label="RESP Breath-1_max<0.000383330538" ]
+    5 -> 11 [label="yes" color="#FF0000"]
+    5 -> 12 [label="no, missing" color="#0000FF"]
+
+    11 [ label="RESP Breath-0_entropy<6.41130733" ]
+    11 -> 23 [label="yes" color="#FF0000"]
+    11 -> 24 [label="no, missing" color="#0000FF"]
+
+    23 [ label="leaf=0.0341274627" ]
+
+    24 [ label="leaf=0.00448159827" ]
+
+    12 [ label="RESP Breath-1_slope<2.0138752e-05" ]
+    12 -> 25 [label="yes" color="#FF0000"]
+    12 -> 26 [label="no, missing" color="#0000FF"]
+
+    25 [ label="RESP Breath-0_slope<-6.019593e-08" ]
+    25 -> 45 [label="yes" color="#FF0000"]
+    25 -> 46 [label="no, missing" color="#0000FF"]
+
+    45 [ label="leaf=-0" ]
+
+    46 [ label="leaf=-0.0273104906" ]
+
+    26 [ label="leaf=0.0015397676" ]
+
+    6 [ label="RESP Breath-0_p90<4.86178687e-05" ]
+    6 -> 13 [label="yes" color="#FF0000"]
+    6 -> 14 [label="no, missing" color="#0000FF"]
+
+    13 [ label="RESP Breath-1_slope<-3.36416792e-06" ]
+    13 -> 27 [label="yes" color="#FF0000"]
+    13 -> 28 [label="no, missing" color="#0000FF"]
+
+    27 [ label="RESP Breath-0_slope<-3.50690215e-08" ]
+    27 -> 47 [label="yes" color="#FF0000"]
+    27 -> 48 [label="no, missing" color="#0000FF"]
+
+    47 [ label="RESP Breath-1_std<0.0269410238" ]
+    47 -> 79 [label="yes" color="#FF0000"]
+    47 -> 80 [label="no, missing" color="#0000FF"]
+
+    79 [ label="leaf=0.0348121375" ]
+
+    80 [ label="leaf=-0.00881171506" ]
+
+    48 [ label="RESP Breath-0_p90<4.71349013e-05" ]
+    48 -> 81 [label="yes" color="#FF0000"]
+    48 -> 82 [label="no, missing" color="#0000FF"]
+
+    81 [ label="leaf=-0.0314836465" ]
+
+    82 [ label="leaf=-0.00252480502" ]
+
+    28 [ label="RESP Breath-1_std<0.0250232816" ]
+    28 -> 49 [label="yes" color="#FF0000"]
+    28 -> 50 [label="no, missing" color="#0000FF"]
+
+    49 [ label="RESP Breath-0_std<3.74060364e-05" ]
+    49 -> 83 [label="yes" color="#FF0000"]
+    49 -> 84 [label="no, missing" color="#0000FF"]
+
+    83 [ label="leaf=0.00750878593" ]
+
+    84 [ label="leaf=-0.016939193" ]
+
+    50 [ label="RESP Breath-0_std<3.79891098e-05" ]
+    50 -> 85 [label="yes" color="#FF0000"]
+    50 -> 86 [label="no, missing" color="#0000FF"]
+
+    85 [ label="leaf=0.0363453887" ]
+
+    86 [ label="leaf=0.000718696276" ]
+
+    14 [ label="RESP Breath-0_max<0.000131170731" ]
+    14 -> 29 [label="yes" color="#FF0000"]
+    14 -> 30 [label="no, missing" color="#0000FF"]
+
+    29 [ label="RESP Breath-0_p90<4.95335662e-05" ]
+    29 -> 51 [label="yes" color="#FF0000"]
+    29 -> 52 [label="no, missing" color="#0000FF"]
+
+    51 [ label="RESP Breath-0_std<3.76182252e-05" ]
+    51 -> 87 [label="yes" color="#FF0000"]
+    51 -> 88 [label="no, missing" color="#0000FF"]
+
+    87 [ label="leaf=0.0148073835" ]
+
+    88 [ label="leaf=0.0603213869" ]
+
+    52 [ label="RESP Breath-0_entropy<6.33441401" ]
+    52 -> 89 [label="yes" color="#FF0000"]
+    52 -> 90 [label="no, missing" color="#0000FF"]
+
+    89 [ label="leaf=0.034520179" ]
+
+    90 [ label="leaf=-0.0227097385" ]
+
+    30 [ label="RESP Breath-0_max<0.000154986323" ]
+    30 -> 53 [label="yes" color="#FF0000"]
+    30 -> 54 [label="no, missing" color="#0000FF"]
+
+    53 [ label="RESP Breath-0_resp_rate<21.0084038" ]
+    53 -> 91 [label="yes" color="#FF0000"]
+    53 -> 92 [label="no, missing" color="#0000FF"]
+
+    91 [ label="leaf=-0" ]
+
+    92 [ label="leaf=-0.0240082238" ]
+
+    54 [ label="RESP Breath-1_max<0.00193406374" ]
+    54 -> 93 [label="yes" color="#FF0000"]
+    54 -> 94 [label="no, missing" color="#0000FF"]
+
+    93 [ label="leaf=-5.6608209e-05" ]
+
+    94 [ label="leaf=0.0360764451" ]
+}

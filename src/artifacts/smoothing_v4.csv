@@ -1,0 +1,4 @@
+Model,variant,accuracy,macro_f1,weighted_f1,kappa,f1_W,f1_Light,f1_Deep,f1_REM
+Cascade,raw,0.5544,0.4612,0.556,0.3333,0.7402,0.3949,0.4,0.3096
+Cascade,smooth_3,0.5655,0.4676,0.561,0.3402,0.7454,0.3967,0.4087,0.3196
+Cascade,smooth_5,0.5703,0.473,0.5649,0.3462,0.748,0.4007,0.4138,0.3296
